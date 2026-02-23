@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Swinburne Ridge | Confidential Data Room</title>
+    <style>
+        :root {
+            --bg-color: #0a0c10;
+            --surface-color: #1a1d24;
+            --text-primary: #ffffff;
+            --text-secondary: #9ca3af;
+            --accent-color: #d4af37; /* Sophisticated Gold */
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-primary);
+            line-height: 1.6;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 2rem 0;
+        }
+
+        .container {
+            max-width: 850px;
+            width: 90%;
+            background-color: var(--surface-color);
+            padding: 3rem;
+            border-radius: 8px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.5);
+            border: 1px solid #2d3139;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 2.5rem;
+            border-bottom: 1px solid #2d3139;
+            padding-bottom: 2rem;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            font-weight: 300;
+            letter-spacing: 2px;
+            margin-bottom: 0.5rem;
+        }
+
+        h2 {
+            font-size: 0.95rem;
+            color: var(--accent-color);
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            font-weight: 500;
+        }
+
+        .metrics-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1.5rem;
+            margin-bottom: 2.5rem;
+        }
+
+        .metric-card {
+            background-color: #111318;
+            padding: 1.5rem;
+            border-radius: 6px;
+            border-left: 3px solid var(--accent-color);
+        }
+
+        .metric-value {
+            font-size: 1.5rem;
+            font-weight: 600;
+            margin-bottom: 0.2rem;
+        }
+
+        .metric-label {
+            font-size: 0.85rem;
+            color: var(--text-secondary);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .highlights-section {
+            background-color: #111318;
+            padding: 2rem;
+            border-radius: 6px;
+            margin-bottom: 2.5rem;
+            border: 1px solid #2d3139;
+        }
+
+        .highlights-section h3 {
+            color: var(--text-primary);
+            margin-bottom: 1rem;
+            font-size: 1.2rem;
+            font-weight: 500;
+        }
+
+        .highlights-list {
+            list-style: none;
+        }
+
+        .highlights-list li {
+            position: relative;
+            padding-left: 1.5rem;
+            margin-bottom: 1rem;
+            color: var(--text-secondary);
+            font-size: 0.95rem;
+        }
+
+        .highlights-list li::before {
+            content: "•";
+            color: var(--accent-color);
+            position: absolute;
+            left: 0;
+            font-size: 1.5rem;
+            line-height: 1;
+            top: -2px;
+        }
+
+        .highlights-list strong {
+            color: var(--text-primary);
+            font-weight: 600;
+        }
+
+        .nda-section {
+            text-align: center;
+        }
+
+        .nda-section p {
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+            margin-bottom: 1.5rem;
+        }
+
+        form {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1rem;
+            text-align: left;
+        }
+
+        .full-width {
+            grid-column: 1 / -1;
+        }
+
+        input {
+            width: 100%;
+            padding: 1rem;
+            background-color: var(--bg-color);
+            border: 1px solid #2d3139;
+            color: var(--text-primary);
+            border-radius: 4px;
+            font-size: 0.95rem;
+        }
+
+        input:focus {
+            outline: none;
+            border-color: var(--accent-color);
+        }
+
+        button {
+            grid-column: 1 / -1;
+            background-color: var(--accent-color);
+            color: var(--bg-color);
+            border: none;
+            padding: 1rem;
+            font-size: 1rem;
+            font-weight: 600;
+            border-radius: 4px;
+            cursor: pointer;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            transition: opacity 0.2s;
+            margin-top: 0.5rem;
+        }
+
+        button:hover {
+            opacity: 0.9;
+        }
+
+        .success-msg {
+            display: none;
+            grid-column: 1 / -1;
+            color: var(--accent-color);
+            text-align: center;
+            font-weight: 500;
+            margin-top: 1rem;
+            padding: 1rem;
+            background-color: rgba(212, 175, 55, 0.1);
+            border-radius: 4px;
+        }
+
+        @media (max-width: 600px) {
+            .container { padding: 1.5rem; }
+            h1 { font-size: 1.8rem; }
+            form { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>SWINBURNE RIDGE</h1>
+            <h2>The Dual-Aspect Altitude Arbitrage</h2>
+        </header>
+
+        <div class="metrics-grid">
+            <div class="metric-card">
+                <div class="metric-value">$105M+</div>
+                <div class="metric-label">Target GDV</div>
+            </div>
+            <div class="metric-card">
+                <div class="metric-value">1,620m²</div>
+                <div class="metric-label">Site Area (4 Lots)</div>
+            </div>
+            <div class="metric-card">
+                <div class="metric-value">~28m AHD</div>
+                <div class="metric-label">Ground Elevation</div>
+            </div>
+        </div>
+
+        <div class="highlights-section">
+            <h3>Strategic Site Advantages</h3>
+            <ul class="highlights-list">
+                <li><strong>The Dual-Aspect Premium:</strong> An expansive 40m southern street frontage capturing unobstructed CBD skyline views, paired seamlessly with a highly coveted north-facing rear overlooking the Kedron Brook canopy.</li>
+                <li><strong>High-Yield Floorplates:</strong> The rare South-to-North orientation enables the design of cross-ventilated "flow-through" sky-homes, allowing developers to command penthouse-level pricing across a wider range of inventory.</li>
+                <li><strong>Clear Demolition Pathway:</strong> The traditional character risk on the site is severely compromised. #17 Swinburne underwent a substantial "raise and build-under" renovation in 2006, clearing the path for an efficient HDR1 tower footprint.</li>
+            </ul>
+        </div>
+
+        <div class="nda-section">
+            <p>Access to the Information Memorandum, Town Planning Review, and Demolition Evidence is strictly restricted. Please register your firm's interest below to digitally execute the Confidentiality Agreement.</p>
+            
+            <form id="ndaForm" action="YOUR_FORMSPREE_ENDPOINT_HERE" method="POST">
+                <input type="text" name="Name" id="fullName" placeholder="Full Name" required>
+                <input type="text" name="Company" id="company" placeholder="Development Firm" required>
+                <input type="email" name="Email" id="email" class="full-width" placeholder="Corporate Email Address" required>
+                <input type="tel" name="Phone" id="phone" class="full-width" placeholder="Direct Contact Number" required>
+                <button type="submit" id="submitBtn">Request Data Room Access</button>
+                <div id="successMsg" class="success-msg">Request received. The Swinburne Ridge Acquisition Team will contact you shortly to provide access.</div>
+            </form>
+        </div>
+    </div>
+
+    <script>
+        var form = document.getElementById("ndaForm");
+        var button = document.getElementById("submitBtn");
+        var status = document.getElementById("successMsg");
+
+        // Success and Error functions for after the form is submitted
+        function success() {
+            form.reset();
+            button.style.display = "none";
+            status.style.display = "block";
+            status.innerHTML = "Request received. The Swinburne Ridge Acquisition Team will contact you shortly to provide access.";
+        }
+
+        function error() {
+            status.style.display = "block";
+            status.style.backgroundColor = "rgba(255, 0, 0, 0.1)";
+            status.style.color = "#ff4444";
+            status.innerHTML = "Oops! There was a problem submitting your request. Please try again.";
+        }
+
+        // Handle the form submission event
+        form.addEventListener("submit", function(ev) {
+            ev.preventDefault();
+            var data = new FormData(form);
+            ajax(form.method, form.action, data, success, error);
+        });
+
+        // Helper function for sending an AJAX request
+        function ajax(method, url, data, success, error) {
+            var xhr = new XMLHttpRequest();
+            xhr.open(method, url);
+            xhr.setRequestHeader("Accept", "application/json");
+            xhr.onreadystatechange = function() {
+                if (xhr.readyState !== XMLHttpRequest.DONE) return;
+                if (xhr.status === 200) {
+                    success(xhr.response, xhr.responseType);
+                } else {
+                    error(xhr.status, xhr.response, xhr.responseType);
+                }
+            };
+            xhr.send(data);
+        }
+    </script>
+</body>
+</html>
